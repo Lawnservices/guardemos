@@ -20,6 +20,7 @@
 
     <!-- Contenedor de la aplicación de notas -->
     <div class="container">
+         <h2 id="nombre"></h2> 
         <h2>Aplicación de Notas</h2>
         <input type="text" id="inputText" placeholder="Escribe una nota..." required>
         <button id="guardarBtn" onclick="guardarNota()">Guardar Nota</button>
@@ -30,7 +31,11 @@
 
     <script src="notas.js"></script>
     <script>
-        
+        let nombre = document.getElementById('nombre');
+
+        let user = localStorage.getItem('currentUser');
+
+        nombre.textContent = 'Bienvenido de nuevo: ' + user;
     </script>
 </body>
 </html>
