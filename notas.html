@@ -36,6 +36,10 @@
         let user = localStorage.getItem('currentUser');
 
         nombre.textContent = 'Bienvenido de nuevo: ' + user;
+
+        if (nombre){
+            nombre.innerText = user || 'Invitado';
+        }
     </script>
 </body>
 </html>
