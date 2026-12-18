@@ -35,10 +35,10 @@
 
         let user = localStorage.getItem('currentUser');
 
-        nombre.textContent = 'Bienvenido de nuevo: ' + user;
+        nombre.textContent = user;
 
         if (nombre){
-            nombre.innerText = user || 'Invitado';
+            nombre.innerText = 'Bienvenido de nuevo: ' + user || 'Invitado';
         }
     </script>
 </body>
